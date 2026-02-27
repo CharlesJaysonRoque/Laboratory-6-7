@@ -1,0 +1,86 @@
+.page-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.top-bar {
+    margin-bottom: 20px;
+}
+
+.btn-add {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #1e293b;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-add:hover {
+    background-color: #334155;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+table th {
+    background-color: #1e293b;
+    color: white;
+    text-align: left;
+    padding: 12px;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+table tr:hover {
+    background-color: #f8fafc;
+}
+
+table td a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+table td a:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.badge-yes {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-no {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.deactivate-link {
+    color: #dc2626;
+    font-weight: 600;
+}
